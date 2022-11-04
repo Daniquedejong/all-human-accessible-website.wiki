@@ -1,0 +1,1 @@
+Ik heb feedback gekregen op de eerste versie van mijn Vini mini website. Hieruit bleek dat ik twee contentvlakken moest maken met een logboek en adviezen. Toen heb ik nagedacht over wat een mooie website verdeling zou zijn hiervoor. Ik heb besloten dat ik de vlakken naast elkaar zou zetten. Dit heb ik gedaan.
